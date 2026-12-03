@@ -2,9 +2,6 @@
 
 | Title | Price | Store | URL |
 |---|---|---|---|
-| manette ps3 sony | 29,99 € | BOUGE (NAMUR) | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1312348-manette-ps3-sony.html) |
-| manette ps3 | 29,99 € | SAMBREVILLE | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1300876-manette-ps3.html) |
-| manette ps3 sony | 19,99 € | BOUGE (NAMUR) | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1312854-manette-ps3-sony.html) |
-| 1 Manette PS3 Motion... | 19,99 € | JETTE | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1299723-1-manette-ps3-motion-controller-gs32o01016318.html) |
-| 1 Manette PS3  Motion... | 19,99 € | JETTE | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1299724-1-manette-ps3-motion-controller-231021706443.html) |
-| Manette Filiaire Générique... | 7,99 € | MONS | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1310058-manette-filiaire-generique-ps3.html) |
+| Manette Ps3 | 29,99 € | WAVRE | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1313372-manette-ps3.html) |
+| Manette moove PS4 PS3 Sony | 9,99 € | COUILLET | [Link](https://www.cashconverters.be/fr/appareils-de-chauffage/1308796-appareil-de-chauffage-primo-w.html) |
+| CHARGEUR MANETTES PS3 | 9,99 € | TUBIZE | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1314501-chargeur-manettes-ps3.html) |
