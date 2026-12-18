@@ -2,7 +2,6 @@
 
 | Title | Price | Store | URL |
 |---|---|---|---|
-| Manette Sans Fil Sony PS3 Red | 29,99 € | MONS | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1320650-manette-sans-fil-sony-ps3-red.html) |
-| manette ps3 | 29,99 € | SAMBREVILLE | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1320583-manette-ps3.html) |
-| Manette ps3 Undercontrol | 19,99 € | GOSSELIES | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1317010-manette-ps3-undercontrol.html) |
-| manette sony ps3 | 19,99 € | MOUSCRON | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1321035-manette-sony-ps3.html) |
+| Console Ps3 Sans manette | 39,99 € | BINCHE | [Link](https://www.cashconverters.be/fr/consoles-sony/1325858-console-ps3-sans-manette.html) |
+| MANETTE PS3 | 19,99 € | MONS | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1329721-manette-ps2.html) |
+| Manette PS3 Moove Sony | 7,99 € | HUY | [Link](https://www.cashconverters.be/fr/accessoires-jeux-video/1327298-manette-ps3-moove-sony.html) |
